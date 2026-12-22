@@ -1,0 +1,17 @@
+{
+ "name": "wsl_toco",
+ "group": "WSL_A",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, mIoU above the most-frequent-class reference",
+ "metric": "val mIoU (19 classes)",
+ "value": 0.0253,
+ "chance": 0.0182,
+ "first10_loss": 0.3471,
+ "last10_loss": 0.13688,
+ "gpu_h": 0.012,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-22 10:37",
+ "notes": "ToCo (Ru et al. 2023) reduced: single-stage ViT (dim 192, depth 6, patch 8), CAM from patch tokens, patch-token contrast (PTC) on confident CAM tokens, online segmentation head trained on CAM pseudo labels after 1/4 of the steps. Workshop: no class-token contrast (CTC), no CRF; 5027 train / 2981 val frames, 3000 steps (first stage); seed 777"
+}
